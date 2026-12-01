@@ -8,3 +8,4 @@ local.properties
 __pycache__/
 *.xcodeproj/
 .DS_Store
+dist/
