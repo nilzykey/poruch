@@ -22,7 +22,7 @@ set(R ${rnnoise_SOURCE_DIR})
 add_library(rnnoise_static STATIC ${R}/src/denoise.c ${R}/src/rnn.c ${R}/src/pitch.c ${R}/src/kiss_fft.c
   ${R}/src/celt_lpc.c ${R}/src/nnet.c ${R}/src/nnet_default.c ${R}/src/parse_lpcnet_weights.c
   ${R}/src/rnnoise_data.c ${R}/src/rnnoise_tables.c)
-target_include_directories(rnnoise_static PUBLIC ${R}/include PRIVATE ${R}/src)
+target_include_directories(rnnoise_static PUBLIC ${R}/include PRIVATE ${R}/src third_party/shim)
 target_compile_definitions(rnnoise_static PRIVATE RNNOISE_BUILD _USE_MATH_DEFINES)
 target_compile_options(rnnoise_static PRIVATE -w -O3)
 
