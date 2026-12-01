@@ -8,7 +8,7 @@
 У налаштуваннях батареї для «Поруч» виберіть «Без обмежень».
 
 **iPhone** (Windows-ПК, безкоштовний Apple ID, далі без ПК):
-1. ПК: iTunes (`winget install -e --id Apple.iTunes`) та iloader (`winget install -e --id nabdev.iloader`).
+1. ПК: iTunes (`winget install -e --id Apple.iTunes`), драйвер (`winget install -e --id Apple.AppleMobileDeviceSupport`, winget-пакет iTunes його не містить) та iloader (`winget install -e --id nabdev.iloader`).
 2. iPhone: LocalDevVPN з App Store.
 3. Кабель → «Довіряти» → iloader: увійти в Apple ID, вибрати iPhone, Install SideStore (Stable).
 4. iPhone: Параметри → Основні → VPN і керування пристроєм → довіряти, перезапустити;
