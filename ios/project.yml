@@ -1,0 +1,30 @@
+name: Poruch
+options: { bundleIdPrefix: app.poruch, deploymentTarget: { iOS: "17.0" } }
+targets:
+  Poruch:
+    type: application
+    platform: iOS
+    sources: [Sources, Assets.xcassets]
+    info:
+      path: build/Info.plist
+      properties:
+        CFBundleDisplayName: Поруч
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIBackgroundModes: [audio, bluetooth-central]
+        NSMicrophoneUsageDescription: Щоб передавати ваш голос на другий телефон.
+        NSBluetoothAlwaysUsageDescription: Щоб з’єднати два телефони напряму.
+        NSLocalNetworkUsageDescription: Щоб передавати голос через точку доступу або спільний Wi-Fi.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.poruch.ios
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_OBJC_BRIDGING_HEADER: Bridge.h
+        HEADER_SEARCH_PATHS: ["$(SRCROOT)/../core/include"]
+        LIBRARY_SEARCH_PATHS: ["$(SRCROOT)/build/lib-$(PLATFORM_NAME)"]
+        OTHER_LDFLAGS: ["-lporuch_core", "-lrnnoise_static", "-lopus", "-lc++"]
+        CODE_SIGNING_ALLOWED: "NO"

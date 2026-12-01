@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18)
+project(poruchjni C CXX)
+add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/../../../../../core core)
+add_library(poruchjni SHARED jni.cpp)
+target_link_libraries(poruchjni poruch_core)
+target_link_options(poruchjni PRIVATE -Wl,-z,max-page-size=16384)

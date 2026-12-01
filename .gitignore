@@ -1,0 +1,10 @@
+build/
+*.apk
+*.ipa
+*.jks
+*.keystore
+.gradle/
+local.properties
+__pycache__/
+*.xcodeproj/
+.DS_Store
