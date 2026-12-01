@@ -7,15 +7,17 @@
 **Android.** Скопіюйте `Poruch.apk` на телефон, відкрийте, дозвольте встановлення з цього джерела.
 У налаштуваннях батареї для «Поруч» виберіть «Без обмежень».
 
-**iPhone** (з Windows-ПК, безкоштовний Apple ID):
-1. Встановіть на ПК iTunes і [Sideloadly](https://sideloadly.io), підключіть iPhone кабелем, натисніть «Довіряти».
-2. Перетягніть `Poruch.ipa` у Sideloadly, введіть свій Apple ID, натисніть Start.
-3. На iPhone: Параметри → Приватність і безпека → Режим розробника (увімкнути, телефон перезапуститься).
-4. Параметри → Основні → VPN і керування пристроєм → довіряти своєму Apple ID.
+**iPhone** (Windows-ПК, безкоштовний Apple ID, далі без ПК):
+1. ПК: iTunes (`winget install -e --id Apple.iTunes`) та iloader (`winget install -e --id nabdev.iloader`).
+2. iPhone: LocalDevVPN з App Store.
+3. Кабель → «Довіряти» → iloader: увійти в Apple ID, вибрати iPhone, Install SideStore (Stable).
+4. iPhone: Параметри → Основні → VPN і керування пристроєм → довіряти, перезапустити;
+   Параметри → Приватність і безпека → Режим розробника.
+5. LocalDevVPN: Connect. SideStore: увійти тим самим Apple ID, My Apps → «7 DAYS».
+6. Зберегти `Poruch.ipa` у «Файли», у SideStore: My Apps → «+» → вибрати файл.
 
-Підпис діє 7 днів. Sideloadly Daemon поновлює його сам, якщо iPhone з увімкненим екраном і ПК
-в одній мережі Wi-Fi (у iTunes увімкніть синхронізацію через Wi-Fi).
-Поновлення без ПК можливе через [SideStore](https://docs.sidestore.io/docs/installation/prerequisites).
+Підпис діє 7 днів: раз на кілька днів увімкніть LocalDevVPN і поновіть обидва застосунки в SideStore.
+Запасний варіант: [Sideloadly](https://sideloadly.io) з автопоновленням через ПК.
 
 ## Користування
 
